@@ -26,6 +26,14 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 |**Uma boa solução seria**| Um programa para mostrar informações da renda total de cada uma das pizzarias para uma melhor distribuição do dinheiro entre os funcionários|
 ## Instrução de posição do produto
 
+
+|**O problema**| Controle de entrega |
+|--------------|-------------------|
+|**O que afeta**| Na |
+|**Impacto**| Melhor organização das rendas e gastos da empresa|
+|**Uma boa solução seria**| Um programa para mostrar informações da renda total de cada uma das pizzarias para uma melhor distribuição do dinheiro entre os funcionários|
+## Instrução de posição do produto
+
 # Visão geral do produto
 
 ## Perspectiva do produto
