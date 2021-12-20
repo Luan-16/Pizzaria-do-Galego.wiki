@@ -29,7 +29,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 |--------------|-------------------|
 |**O que afeta**| Na entrega , pois os clientes reclamam de não  saberem quando irão receber o seu produto|
 |**Impacto**| Melhor atendimento e entrega|
-|**Uma boa solução seria**| Um programa para mostrar informações da renda total de cada uma das pizzarias para uma melhor distribuição do dinheiro entre os funcionários|
+|**Uma boa solução seria**| Um programa para mostrar informar ao cliente quando o pedido sair|
 
 
 
