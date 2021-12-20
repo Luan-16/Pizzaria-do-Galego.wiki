@@ -5,3 +5,4 @@ O projeto é um _running exemple_ da disciplina de Análise e Projeto de Sistema
 | -----  | ------------------------ |
 | Fulano | Desenvolvedor |
 | Beltrano | Gerente de Projeto |
+| Ligia  | Coach  |
