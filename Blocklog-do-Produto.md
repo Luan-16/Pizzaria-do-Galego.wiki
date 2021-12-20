@@ -1,4 +1,6 @@
 # **Histórias de Usuário**
+Esta página armazenará os pedidos de cada usuário quanto ao sistema da pizzaria
+
 | Identificador   |  História |  Pontuação  |  Check  |
 | -----  | ------------------------ | ------ | ------ |
 | US01 | Como **proprietário** desejo ver os gastos de cada pizzaria e o valor total gasto |  X  |  X  |
