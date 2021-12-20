@@ -3,9 +3,9 @@ O projeto é um _running exemple_ da disciplina de Análise e Projeto de Sistema
 # Equipe
 | Nome   |  Função   |  
 | -----  | ------------------------ |
-| Fulano | Desenvolvedor |
+| Júnior | Desenvolvedor |
 | Luan | Gerente de Projeto |
 | Layzla  | Coach  |
 | Manoel | Redator Técnico |
-| Sei la | Analista de Sistema |
+| Ligia | Analista de Sistema |
 
