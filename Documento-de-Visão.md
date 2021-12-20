@@ -45,7 +45,7 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar...
 
 # Recursos do produto
 1. Melhor controle das vendas
-2.
-3.
+2. O software emitirá uma notificação para que o cliente saiba quando receber seu pedido
+3. O software recomendará pratos de acordo com os pedidos recentes do cliente
 
 
