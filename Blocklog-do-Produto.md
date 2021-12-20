@@ -5,4 +5,4 @@
 | US02 | Como **cliente** gostaria de realizar e avaliar os pedidos. |  X  |  X  |
 | US03 | Como **gerente** desejo visualizar os salários de meus funcionários. |  X  |  X  |
 | US04 | Como **entregador** gostaria visualizar as entregas feitas. |  X  |  X  |
-| US05 | Como **gerente** também desejo ver o cadastro dos funcionários e entregadores. |  X  |  X  |
+| US03 | Como **gerente** também desejo ver o cadastro dos funcionários e entregadores. |  X  |  X  |
