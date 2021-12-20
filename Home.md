@@ -6,6 +6,6 @@ O projeto é um _running exemple_ da disciplina de Análise e Projeto de Sistema
 | Ligia | Desenvolvedor |
 | Luan | Gerente de Projeto |
 | Layzla  | Coach  |
-| Manoel | Redator Técnico |
+| João | Redator Técnico |
 | Eliezer | Analista de Sistema |
 
