@@ -13,7 +13,11 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 
 ## Instrução do problema
-
+|**O problema**| Controle de vendas|
+|--------------|-------------------|
+|**O que afeta**| Na saúde financeira da empresa|
+|**Impacto**| No crescimento da empresa|
+|**Uma boa solução seria**| Criar uma planilha e anotar todos os produtos vendidos por dia, para que no final do mês seja possível visualizar como esta indo as vendas|
 ## Instrução de posição do produto
 
 # Visão geral do produto
