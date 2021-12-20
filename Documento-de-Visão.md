@@ -26,5 +26,8 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar...
 
 # Recursos do produto
+1. Melhor controle das vendas
+2.
+3.
 
 
