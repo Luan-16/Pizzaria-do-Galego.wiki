@@ -6,3 +6,4 @@
 | US03 | Como **gerente** desejo visualizar os salários de meus funcionários. |  X  |  X  |
 | US04 | Como **entregador** gostaria visualizar as entregas feitas. |  X  |  X  |
 | US03 | Como **gerente** também desejo ver o cadastro dos funcionários e entregadores. |  X  |  X  |
+| US05 | Como **pizzaola** desejo ver quais e quanto são os ingredientes comprados. |  X  |  X  |
