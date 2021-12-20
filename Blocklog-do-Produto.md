@@ -11,4 +11,4 @@ Esta página armazenará os pedidos de cada usuário quanto ao sistema da pizzar
 | US05 | Como **pizzaola** desejo ver quais e quanto são os ingredientes comprados. |  X  |  X  |
 | US06 | Como **funcionário** gostaria ver quais os ingredientes para serem comprados. |  X  |  X  |
 | US07 | Como **cliente** desejo visualizar os sabores e preços das pizzas. |  X  |  X  |
-| US07 | Como **cliente** desejo que informe-me quando o pedido sair. |  X  |  X  |
+| US08 | Como **cliente** desejo que informe-me quando o pedido sair. |  X  |  X  |
