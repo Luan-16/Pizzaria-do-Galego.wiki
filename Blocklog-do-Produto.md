@@ -8,7 +8,6 @@ Esta página armazenará os pedidos de cada usuário quanto ao sistema da pizzar
 | US03 | Como **gerente** desejo visualizar os salários de meus funcionários. |  X  |  X  |
 | US04 | Como **entregador** gostaria visualizar as entregas à serem feitas. |  X  |  X  |
 | US03 | Como **gerente** também desejo ver o cadastro dos funcionários. |  X  |  X  |
-| US05 | Como **pizzaola** desejo ver quais e quanto são os ingredientes comprados. |  X  |  X  |
-| US06 | Como **funcionário** gostaria ver quais os ingredientes para serem comprados. |  X  |  X  |
-| US07 | Como **cliente** desejo visualizar os sabores e preços das pizzas. |  X  |  X  |
-| US08 | Como **cliente** desejo que informe-me quando o pedido sair. |  X  |  X  |
+| US05 | Como **funcionário** gostaria ver quais os ingredientes para serem comprados. |  X  |  X  |
+| US06 | Como **cliente** desejo visualizar os sabores e preços das pizzas. |  X  |  X  |
+| US07 | Como **cliente** desejo que informe-me quando o pedido sair. |  X  |  X  |
