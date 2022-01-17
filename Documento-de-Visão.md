@@ -44,9 +44,9 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar...
 
 # Recursos do produto
-1.Entrar e Registra-se
+1.O cliente deve entrar e registra-se
 
-2.Escolher itens
+2.O cliente de escolher o que deseja consumir 
 
 3.Finalizar compra
 
