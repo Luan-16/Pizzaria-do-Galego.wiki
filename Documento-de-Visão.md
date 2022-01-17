@@ -54,6 +54,6 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar...
 
 5.Entregador receberar os pedidos para entrega-los.
 
-6. O software recomendará pratos de acordo com os pedidos recentes do cliente.
+6.O software recomendará pratos de acordo com os pedidos recentes do cliente.
 
 
