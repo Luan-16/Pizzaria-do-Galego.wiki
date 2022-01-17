@@ -44,8 +44,11 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar...
 
 # Recursos do produto
-1. Melhor controle das vendas
-2. O software emitirá uma notificação para que o cliente saiba quando receber seu pedido
-3. O software recomendará pratos de acordo com os pedidos recentes do cliente
+1. Entrar e Registra-se.
+2.Escolher itens.
+3.Finalizar compra.
+4. O software emitirá uma notificação para que o cliente saiba quando receber seu pedido.
+5.Entregador receberar os pedidos para entrega-los.
+6. O software recomendará pratos de acordo com os pedidos recentes do cliente.
 
 
